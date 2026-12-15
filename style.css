@@ -278,3 +278,126 @@ ul, ol {
   align-items: center;
   margin-bottom: 1.5rem;
 }
+/* ==========================================================================
+   7. LAYOUT FLUIDO, TABLAS Y MEDIA QUERIES (Actividad #6)
+   ========================================================================== */
+
+/* Grilla adaptable para el Dashboard (index.html) */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  list-style: none;
+  padding-left: 0;
+}
+
+.stat-card {
+  background-color: var(--color-bg);
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  border-left: 4px solid var(--color-primary);
+}
+
+/* Estilos para Fieldsets y Formularios (reportar.html) */
+fieldset {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+legend {
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: 0 0.5rem;
+}
+
+.radio-group, .checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Tabla responsiva (rescates.html) */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+th, td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+thead {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+tfoot td {
+  font-weight: 600;
+  color: var(--color-text-muted);
+  background-color: var(--color-bg);
+}
+
+/* ==========================================================================
+   MEDIA QUERIES (Tablets y Dispositivos Móviles)
+   ========================================================================== */
+
+/* Tablets (pantallas menores a 900px) */
+@media (max-width: 900px) {
+  .dashboard-grid,
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Dispositivos móviles (pantallas menores a 600px) */
+@media (max-width: 600px) {
+  body {
+    padding: 0.75rem 0.5rem;
+  }
+
+  header, section, aside, footer {
+    padding: 1rem;
+  }
+
+  /* Menú apilado en móvil */
+  nav ul {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  /* Grillas a 1 sola columna en móvil */
+  .dashboard-grid,
+  .stat-grid,
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Botones a ancho completo para facilitar el toque táctil */
+  .flex-group,
+  .card-footer {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

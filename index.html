@@ -25,40 +25,51 @@
             <h2 id="titulo-bienvenida">Nuestra Misión</h2>
             <p>Conectamos a rescatistas, voluntarios y hogares responsables para brindar una segunda oportunidad a animales en situación de vulnerabilidad.</p>
         </section>
+
         <section aria-labelledby="titulo-servicios">
             <h2 id="titulo-servicios">¿Cómo funciona el sistema?</h2>
-            <article>
-                <h3>1. Reporte Ciudadano</h3>
-                <p>Si encuentras un animal herido o abandonado, puedes registrar su ubicación exacta y estado de salud mediante nuestro formulario en línea.</p>
-                <p><a href="reportar.html">Ir al formulario de reporte</a></p>
-            </article>
-            <article>
-                <h3>2. Atención y Rehabilitación</h3>
-                <p>Nuestro equipo registra cada caso en la base de datos pública para coordinar atención veterinaria y hogares temporales.</p>
-            </article>
-            <article>
-                <h3>3. Adopción Responsable</h3>
-                <p>Consulta el catálogo actualizado de animales listos para encontrar una familia definitiva.</p>
-                <p><a href="rescates.html">Ver animales disponibles</a></p>
-            </article>
+            <div class="dashboard-grid">
+                <article class="card">
+                    <div>
+                        <h3>1. Reporte Ciudadano</h3>
+                        <p>Si encuentras un animal herido o abandonado, puedes registrar su ubicación exacta y estado de salud mediante nuestro formulario en línea.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="reportar.html" class="btn btn-primary">Ir al formulario</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div>
+                        <h3>2. Atención y Rehabilitación</h3>
+                        <p>Nuestro equipo registra cada caso en la base de datos pública para coordinar atención veterinaria y hogares temporales.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div>
+                        <h3>3. Adopción Responsable</h3>
+                        <p>Consulta el catálogo actualizado de animales listos para encontrar una familia definitiva.</p>
+                    </div>
+                    <div class="card-footer">
+                        <a href="rescates.html" class="btn btn-secondary">Ver animales</a>
+                    </div>
+                </article>
+            </div>
         </section>
+
         <aside aria-labelledby="titulo-estadisticas">
             <h2 id="titulo-estadisticas">Resumen del Mes</h2>
-            <ul>
-                <li><strong>Rescates atendidos:</strong> 24 casos</li>
-                <li><strong>En rehabilitación:</strong> 9 animales</li>
-                <li><strong>Adopciones exitosas:</strong> 15 hogares</li>
+            <ul class="stat-grid">
+                <li class="stat-card"><strong>Rescates atendidos:</strong><br> 24 casos</li>
+                <li class="stat-card"><strong>En rehabilitación:</strong><br> 9 animales</li>
+                <li class="stat-card"><strong>Adopciones exitosas:</strong><br> 15 hogares</li>
             </ul>
         </aside>
 
-        <!-- ================================================================
-             DEMOSTRACIÓN DE COMPONENTES UI KIT (Actividad #5)
-             ================================================================ -->
+        <!-- DEMOSTRACIÓN DE COMPONENTES UI KIT -->
         <section aria-labelledby="titulo-uikit">
             <h2 id="titulo-uikit">Guía Visual de Componentes (UI Kit)</h2>
             <p>Demostración de botones, alertas, formularios y tarjetas del Design System.</p>
 
-            <!-- 1. Botones -->
             <h3>Botones</h3>
             <div class="flex-group">
                 <button type="button" class="btn btn-primary">Enviar Reporte</button>
@@ -66,7 +77,6 @@
                 <button type="button" class="btn btn-danger">Eliminar Caso</button>
             </div>
 
-            <!-- 2. Alertas / Badges -->
             <h3>Alertas de Urgencia (Badges)</h3>
             <div class="flex-group">
                 <span class="badge badge-high">Urgencia Alta</span>
@@ -74,7 +84,6 @@
                 <span class="badge badge-low">Urgencia Baja</span>
             </div>
 
-            <!-- 3. Formularios -->
             <h3>Campos de Formulario</h3>
             <div class="form-group">
                 <label for="demo-nombre" class="form-label">Nombre provisional del animal</label>
@@ -90,7 +99,6 @@
                 </select>
             </div>
 
-            <!-- 4. Tarjetas de Animales -->
             <h3>Tarjetas de Casos (Cards)</h3>
             <div class="cards-grid">
                 <article class="card">
@@ -148,4 +156,5 @@
     </footer>
 </body>
 </html>
+
 

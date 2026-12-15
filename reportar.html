@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Formulario para reportar un animal para rescate">
     <title>Reportar Rescate | Control de Rescate y Adopción</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-    <img src="assets/img/logo.png" alt="Logo del Sistema de Rescate Animal" width="320" height="175">
-    <h1>Sistema de Control de Rescate y Adopción Animal</h1>
+        <img src="assets/img/logo.png" alt="Logo del Sistema de Rescate Animal" width="320" height="175">
+        <h1>Sistema de Control de Rescate y Adopción Animal</h1>
         <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
@@ -28,66 +28,73 @@
                 <form action="rescates.html" method="get">
                     <fieldset>
                         <legend>Datos del Reportante</legend>
-                        <p>
-                            <label for="nombre-reportante">Nombre completo (*):</label><br>
-                            <input type="text" id="nombre-reportante" name="nombre_reportante" required minlength="3" maxlength="80" placeholder="Ej. María Pérez">
-                        </p>
-                        <p>
-                            <label for="telefono-reportante">Teléfono de contacto (*):</label><br>
-                            <input type="tel" id="telefono-reportante" name="telefono_reportante" required pattern="[0-9]{10}" title="Ingrese un número de 10 dígitos" placeholder="Ej. 0991234567">
-                        </p>
-                        <p>
-                            <label for="correo-reportante">Correo electrónico (*):</label><br>
-                            <input type="email" id="correo-reportante" name="correo_reportante" required placeholder="usuario@dominio.com">
-                        </p>
+                        <div class="form-group">
+                            <label for="nombre-reportante" class="form-label">Nombre completo (*):</label>
+                            <input type="text" id="nombre-reportante" name="nombre_reportante" class="form-control" required minlength="3" maxlength="80" placeholder="Ej. María Pérez">
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono-reportante" class="form-label">Teléfono de contacto (*):</label>
+                            <input type="tel" id="telefono-reportante" name="telefono_reportante" class="form-control" required pattern="[0-9]{10}" title="Ingrese un número de 10 dígitos" placeholder="Ej. 0991234567">
+                        </div>
+                        <div class="form-group">
+                            <label for="correo-reportante" class="form-label">Correo electrónico (*):</label>
+                            <input type="email" id="correo-reportante" name="correo_reportante" class="form-control" required placeholder="usuario@dominio.com">
+                        </div>
                     </fieldset>
+
                     <fieldset>
                         <legend>Información del Animal Rescatado</legend>
-                        <p>
-                            <label for="titulo-caso">Título del caso o nombre provisional (*):</label><br>
-                            <input type="text" id="titulo-caso" name="titulo_caso" required minlength="3" maxlength="100" placeholder="Ej. Cachorro rescatado en Av. Universitaria / Firulais">
-                        </p>
-                        <p>
-                            <label for="categoria">Categoría (*):</label><br>
-                            <select id="categoria" name="categoria" required>
+                        <div class="form-group">
+                            <label for="titulo-caso" class="form-label">Título del caso o nombre provisional (*):</label>
+                            <input type="text" id="titulo-caso" name="titulo_caso" class="form-control" required minlength="3" maxlength="100" placeholder="Ej. Cachorro rescatado en Av. Universitaria / Firulais">
+                        </div>
+                        <div class="form-group">
+                            <label for="categoria" class="form-label">Categoría (*):</label>
+                            <select id="categoria" name="categoria" class="form-control" required>
                                 <option value="">-- Seleccione una categoría --</option>
                                 <option value="Perros">Perros</option>
                                 <option value="Gatos">Gatos</option>
                                 <option value="Fauna Silvestre">Fauna Silvestre</option>
                             </select>
-                        </p>
+                        </div>
                         <fieldset>
                             <legend>Nivel de urgencia médica (*):</legend>
-                            <p>
+                            <div class="radio-group">
                                 <input type="radio" id="urgencia-alta" name="urgencia" value="Alta" required>
-                                <label for="urgencia-alta">Alta (Riesgo vital, atropello o hemorragia)</label><br>
+                                <label for="urgencia-alta">Alta (Riesgo vital, atropello o hemorragia)</label>
+                            </div>
+                            <div class="radio-group">
                                 <input type="radio" id="urgencia-media" name="urgencia" value="Media">
-                                <label for="urgencia-media">Media (Heridas leves, desnutrición o cojera)</label><br>
+                                <label for="urgencia-media">Media (Heridas leves, desnutrición o cojera)</label>
+                            </div>
+                            <div class="radio-group">
                                 <input type="radio" id="urgencia-baja" name="urgencia" value="Baja">
                                 <label for="urgencia-baja">Baja (Animal sano en situación de abandono)</label>
-                            </p>
+                            </div>
                         </fieldset>
-                        <p>
-                            <label for="fecha-avistamiento">Fecha del avistamiento (*):</label><br>
-                            <input type="date" id="fecha-avistamiento" name="fecha_avistamiento" required>
-                        </p>
-                        <p>
-                            <label for="ubicacion">Dirección o referencia exacta (*):</label><br>
-                            <input type="text" id="ubicacion" name="ubicacion" required minlength="5" maxlength="150" placeholder="Calle principal, intersección y referencia">
-                        </p>
-                        <p>
-                            <label for="descripcion">Descripción detallada del estado en que se encontró (*):</label><br>
-                            <textarea id="descripcion" name="descripcion" rows="4" cols="45" required minlength="10" placeholder="Describa lesiones visibles, comportamiento, color y tamaño aproximado..."></textarea>
-                        </p>
+                        <div class="form-group">
+                            <label for="fecha-avistamiento" class="form-label">Fecha del avistamiento (*):</label>
+                            <input type="date" id="fecha-avistamiento" name="fecha_avistamiento" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="ubicacion" class="form-label">Dirección o referencia exacta (*):</label>
+                            <input type="text" id="ubicacion" name="ubicacion" class="form-control" required minlength="5" maxlength="150" placeholder="Calle principal, intersección y referencia">
+                        </div>
+                        <div class="form-group">
+                            <label for="descripcion" class="form-label">Descripción detallada del estado en que se encontró (*):</label>
+                            <textarea id="descripcion" name="descripcion" rows="4" class="form-control" required minlength="10" placeholder="Describa lesiones visibles, comportamiento, color y tamaño aproximado..."></textarea>
+                        </div>
                     </fieldset>
-                    <p>
+
+                    <div class="checkbox-group">
                         <input type="checkbox" id="confirmacion" name="confirmacion" required>
                         <label for="confirmacion">Confirmo que la información proporcionada es verídica (*).</label>
-                    </p>
-                    <p>
-                        <button type="submit">Enviar Reporte</button>
-                        <button type="reset">Limpiar Formulario</button>
-                    </p>
+                    </div>
+
+                    <div class="flex-group">
+                        <button type="submit" class="btn btn-primary">Enviar Reporte</button>
+                        <button type="reset" class="btn btn-secondary">Limpiar Formulario</button>
+                    </div>
                 </form>
             </article>
         </section>
@@ -97,3 +104,4 @@
     </footer>
 </body>
 </html>
+
