@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Sistema web de Control de Rescate y Adopción de animales">
     <title>Inicio | Control de Rescate y Adopción</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -50,6 +50,95 @@
                 <li><strong>Adopciones exitosas:</strong> 15 hogares</li>
             </ul>
         </aside>
+
+        <!-- ================================================================
+             DEMOSTRACIÓN DE COMPONENTES UI KIT (Actividad #5)
+             ================================================================ -->
+        <section aria-labelledby="titulo-uikit">
+            <h2 id="titulo-uikit">Guía Visual de Componentes (UI Kit)</h2>
+            <p>Demostración de botones, alertas, formularios y tarjetas del Design System.</p>
+
+            <!-- 1. Botones -->
+            <h3>Botones</h3>
+            <div class="flex-group">
+                <button type="button" class="btn btn-primary">Enviar Reporte</button>
+                <button type="button" class="btn btn-secondary">Limpiar Formulario</button>
+                <button type="button" class="btn btn-danger">Eliminar Caso</button>
+            </div>
+
+            <!-- 2. Alertas / Badges -->
+            <h3>Alertas de Urgencia (Badges)</h3>
+            <div class="flex-group">
+                <span class="badge badge-high">Urgencia Alta</span>
+                <span class="badge badge-medium">Urgencia Media</span>
+                <span class="badge badge-low">Urgencia Baja</span>
+            </div>
+
+            <!-- 3. Formularios -->
+            <h3>Campos de Formulario</h3>
+            <div class="form-group">
+                <label for="demo-nombre" class="form-label">Nombre provisional del animal</label>
+                <input type="text" id="demo-nombre" class="form-control" placeholder="Ej. Max, Luna, Paco...">
+            </div>
+            <div class="form-group">
+                <label for="demo-categoria" class="form-label">Categoría</label>
+                <select id="demo-categoria" class="form-control">
+                    <option value="">-- Seleccione una categoría --</option>
+                    <option value="Perros">Perros</option>
+                    <option value="Gatos">Gatos</option>
+                    <option value="Fauna Silvestre">Fauna Silvestre</option>
+                </select>
+            </div>
+
+            <!-- 4. Tarjetas de Animales -->
+            <h3>Tarjetas de Casos (Cards)</h3>
+            <div class="cards-grid">
+                <article class="card">
+                    <div>
+                        <div class="card-header">
+                            <h4 class="card-title">Luna (RES-002)</h4>
+                            <span class="badge badge-high">Alta</span>
+                        </div>
+                        <p class="card-meta">Gatos • Centro Histórico</p>
+                    </div>
+                    <p>En tratamiento veterinario intensivo tras rescate de emergencia.</p>
+                    <div class="card-footer">
+                        <button type="button" class="btn btn-primary">Ver ficha</button>
+                        <button type="button" class="btn btn-danger">Cerrar caso</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div>
+                        <div class="card-header">
+                            <h4 class="card-title">Paco (RES-004)</h4>
+                            <span class="badge badge-medium">Media</span>
+                        </div>
+                        <p class="card-meta">Fauna Silvestre • Parque Central</p>
+                    </div>
+                    <p>Zarigüeya en proceso de rehabilitación y observación nutricional.</p>
+                    <div class="card-footer">
+                        <button type="button" class="btn btn-primary">Ver ficha</button>
+                        <button type="button" class="btn btn-secondary">Editar</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div>
+                        <div class="card-header">
+                            <h4 class="card-title">Max (RES-001)</h4>
+                            <span class="badge badge-low">Baja</span>
+                        </div>
+                        <p class="card-meta">Perros • Sector Norte</p>
+                    </div>
+                    <p>Sano, vacunado y disponible para proceso de adopción responsable.</p>
+                    <div class="card-footer">
+                        <button type="button" class="btn btn-primary">Adoptar</button>
+                        <button type="button" class="btn btn-secondary">Detalles</button>
+                    </div>
+                </article>
+            </div>
+        </section>
     </main>
     <footer>
         <p>&copy; 2026 Sistema de Control de Rescate y Adopción. Todos los derechos reservados.</p>
@@ -59,3 +148,4 @@
     </footer>
 </body>
 </html>
+
